@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDo App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>❤️ Minhas Tarefas</h1>
+    <button id="dark"> <i class="fa-solid fa-moon" style="color: rgb(208, 12, 168);"></i></button>
+    <button id="light"> <i class="fa-solid fa-sun" style="color: rgb(208, 12, 168);"></i></button>
+  </header>
+  
+  <h2></h2>
+  <br>
+
+  <div class="input-area">
+    <input type="text" id="inputTarefa" placeholder="Digite uma tarefa...">
+    <button id="btnAdicionar">Adicionar</button>
+  </div>
+
+  <div class="filtros">
+    <button id="todas">Todas</button>
+    <button id="pendentes">Pendentes</button>
+    <button id="concluidas">Concluídas</button>
+  </div>
+
+  <ul id="lista"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
